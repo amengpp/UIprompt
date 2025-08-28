@@ -1,0 +1,22 @@
+User-agent: *
+Allow: /
+
+# 主要页面
+Allow: /
+Allow: /prompts
+Allow: /prompts/*
+Allow: /product-manager
+Allow: /ui-designer
+
+# Sitemap位置
+Sitemap: https://ui-prompt-2.vercel.app/sitemap.xml
+
+# 爬虫延迟（毫秒）
+Crawl-delay: 1
+
+# 禁止访问的目录
+Disallow: /api/
+Disallow: /_next/
+Disallow: /.next/
+Disallow: /admin/
+Disallow: /test/
