@@ -16,7 +16,7 @@ import { PromptCategory } from '../../types';
 import { 
   PaintBrushIcon,
   Squares2X2Icon,
-  SwatchIcon,
+  ColorSwatchIcon,
   DevicePhoneMobileIcon,
   CubeTransparentIcon,
   SparklesIcon,
@@ -63,7 +63,7 @@ export default function UIDesignerPage() {
     'prototype': <DevicePhoneMobileIcon className="w-6 h-6" />,
     'usability-test': <HandRaisedIcon className="w-6 h-6" />,
     'iteration': <SparklesIcon className="w-6 h-6" />,
-    'handoff': <SwatchIcon className="w-6 h-6" />
+    'handoff': <ColorSwatchIcon className="w-6 h-6" />
   };
 
   const designWorkflowSteps = [
