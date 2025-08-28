@@ -347,7 +347,7 @@ export default function PromptDetailPage() {
                   <PromptCard
                     key={relatedPrompt.id}
                     prompt={relatedPrompt}
-                    onClick={(id) => router.push(`/prompts/${id}`)}
+                    onPromptClick={(id) => router.push(`/prompts/${id}`)}
                     variant="compact"
                   />
                 ))}

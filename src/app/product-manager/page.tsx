@@ -258,7 +258,7 @@ export default function ProductManagerPage() {
                 <PromptCard
                   key={prompt.id}
                   prompt={prompt}
-                  onClick={handlePromptClick}
+                  onPromptClick={handlePromptClick}
                   variant="detailed"
                 />
               ))}

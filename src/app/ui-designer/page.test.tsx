@@ -25,7 +25,7 @@ jest.mock('next/link', () => {
 jest.mock('@heroicons/react/24/outline', () => ({
   PaintBrushIcon: ({ className }: { className?: string }) => <div data-testid="paint-brush-icon" className={className}>PaintBrushIcon</div>,
   Squares2X2Icon: ({ className }: { className?: string }) => <div data-testid="squares-2x2-icon" className={className}>Squares2X2Icon</div>,
-  ColorSwatchIcon: ({ className }: { className?: string }) => <div data-testid="color-swatch-icon" className={className}>ColorSwatchIcon</div>,
+  SwatchIcon: ({ className }: { className?: string }) => <div data-testid="swatch-icon" className={className}>SwatchIcon</div>,
   DevicePhoneMobileIcon: ({ className }: { className?: string }) => <div data-testid="device-phone-mobile-icon" className={className}>DevicePhoneMobileIcon</div>,
   CubeTransparentIcon: ({ className }: { className?: string }) => <div data-testid="cube-transparent-icon" className={className}>CubeTransparentIcon</div>,
   SparklesIcon: ({ className }: { className?: string }) => <div data-testid="sparkles-icon" className={className}>SparklesIcon</div>,
